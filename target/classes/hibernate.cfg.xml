@@ -1,0 +1,41 @@
+<!DOCTYPE hibernate-configuration PUBLIC
+ "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+ "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+
+        <!-- DB Connection -->
+        <property name="hibernate.connection.driver_class">
+            com.mysql.cj.jdbc.Driver
+        </property>
+
+        <property name="hibernate.connection.url">
+            jdbc:mysql://localhost:3306/sec51
+        </property>
+
+        <property name="hibernate.connection.username">
+            root
+        </property>
+
+        <property name="hibernate.connection.password">
+            0709
+        </property>
+
+        <!-- Hibernate -->
+        <property name="hibernate.dialect">
+            org.hibernate.dialect.MySQLDialect
+        </property>
+
+        <property name="hibernate.show_sql">true</property>
+
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <!-- Mappings -->
+        <mapping class="com.klu.entity.ProductIdentity"/>
+        <mapping class="com.klu.entity.ProductAuto"/>
+        <mapping class="com.klu.entity.ProductSequence"/>
+        <mapping class="com.klu.entity.ProductTable"/>
+
+    </session-factory>
+</hibernate-configuration>
